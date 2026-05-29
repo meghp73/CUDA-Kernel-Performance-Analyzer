@@ -25,7 +25,7 @@ Static analysis tool for CUDA kernel source, using Clang AST matchers to identif
 ## Build
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/meghp73/CUDA-Kernel-Performance-Analyzer
 cd cuda-kernel-performance-analyzer
 mkdir -p build
 cd build
@@ -126,7 +126,3 @@ ctest --output-on-failure
 ```
 
 This repository includes integration tests that validate kernel detection, launch parsing, JSON serialization, and SARIF-compatible output.
-
-## License
-
-MIT License — see `LICENSE`.
