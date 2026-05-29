@@ -1,0 +1,13 @@
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/compile_commands.json
+/*.o
+/*.obj
+/*.pyc
+/.DS_Store
+*/.vs/
+*.swp
+*.swo
+*.tmp
+*.log
